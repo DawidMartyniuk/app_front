@@ -1,3 +1,4 @@
+import 'package:app_front/features/exercise_selection/screens/exercise_selection_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'core/widgets/main_bottom_nav.dart';
@@ -18,7 +19,7 @@ class _MainScreenState extends ConsumerState<MainScreen> {
     // ExerciseSelectionScreen(),
     // PoseCaptureScreen(),
     // ProfileScreen()
-    Center(child: Text('Analiza')),
+    ExerciseSelectionScreen(),
     Center(child: Text('Historia')),
     Center(child: Text('Wzorce')),
     Center(child: Text('Profil')),
@@ -39,7 +40,7 @@ class _MainScreenState extends ConsumerState<MainScreen> {
   Widget build(BuildContext context) {
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Main Screen')),
+      
       body: _pages[_selectedPageIndex],
       bottomNavigationBar: MainBottomNav(
         currentIndex: _selectedPageIndex,
